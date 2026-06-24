@@ -22,3 +22,6 @@ classes/
 /fabric/build/
 /neoforge/build/
 /forge/build/
+/build/tmp/jar/MANIFEST.MF
+/build/tmp/sourcesJar/MANIFEST.MF
+/build/reports/problems/problems-report.html
