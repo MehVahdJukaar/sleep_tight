@@ -50,7 +50,7 @@ public abstract class BedBlockMixin extends Block implements ISleepTightBed {
         return original.call(level);
     }
 
-
+//TODO: make both of these not overrides
     @Override
     public void animateTick(BlockState state, Level level, BlockPos pos, RandomSource random) {
         super.animateTick(state, level, pos, random);
